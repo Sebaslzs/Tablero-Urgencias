@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Base de datos del piloto (contiene los registros del servicio)
+backend/data/*.db
+backend/data/*.db-journal
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Editores y sistema
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# Impeccable (skill de diseño de terceros): se reinstala con `npx impeccable install`,
+# no es parte del proyecto. La config local tampoco va a git (nombre "*.local.json"
+# a propósito, igual que .claude/settings.local.json).
+.claude/
+.cursor/
+.gemini/
+.impeccable/
